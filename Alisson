@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CARRIEL CONTA | Soluções digitais</title>
+  <meta name="description" content="CARRIEL CONTA - Atendimento rápido, soluções digitais e suporte personalizado." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f6f8fb;
+      color: #172033;
+      line-height: 1.6;
+    }
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .logo { font-size: 24px; font-weight: 800; letter-spacing: .5px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: 600;
+    }
+    .hero {
+      padding: 90px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: white;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 60px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+    .hero p { font-size: 19px; margin-bottom: 28px; max-width: 600px; }
+    .btn {
+      display: inline-block;
+      background: #22c55e;
+      color: #052e16;
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      box-shadow: 0 10px 24px rgba(0,0,0,.25);
+    }
+    .card {
+      background: white;
+      color: #172033;
+      padding: 28px;
+      border-radius: 24px;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, .18);
+    }
+    section { padding: 70px 8%; }
+    h2 { font-size: 34px; margin-bottom: 16px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+    .service {
+      background: white;
+      padding: 26px;
+      border-radius: 20px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, .08);
+    }
+    .service h3 { margin-bottom: 10px; color: #1d4ed8; }
+    .contact {
+      background: #0f172a;
+      color: white;
+      border-radius: 28px;
+      padding: 42px;
+      text-align: center;
+    }
+    .contact p { margin: 12px 0 24px; }
+    footer {
+      text-align: center;
+      padding: 28px 8%;
+      color: #64748b;
+    }
+    @media (max-width: 650px) {
+      nav a { margin-left: 0; margin-right: 14px; }
+      .hero { padding-top: 60px; }
+      .contact { padding: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">CARRIEL CONTA</div>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Soluções digitais simples, rápidas e confiáveis.</h1>
+        <p>Atendimento personalizado para quem precisa resolver processos online com praticidade, segurança e agilidade.</p>
+        <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <div class="card">
+        <h2>Atendimento direto</h2>
+        <p>Explique o que você precisa e receba orientação para o melhor caminho.</p>
+        <br />
+        <strong>Horário:</strong>
+        <p>Segunda a sexta, das 9h às 18h</p>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <h2>Nossos serviços</h2>
+      <p>Veja algumas formas como podemos ajudar você.</p>
+      <div class="grid">
+        <div class="service">
+          <h3>Suporte digital</h3>
+          <p>Ajuda com cadastros, acessos, contas e processos online.</p>
+        </div>
+        <div class="service">
+          <h3>Atendimento personalizado</h3>
+          <p>Orientação clara, sem complicação e de acordo com sua necessidade.</p>
+        </div>
+        <div class="service">
+          <h3>Agilidade</h3>
+          <p>Comunicação rápida para facilitar sua rotina.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre a CARRIEL CONTA</h2>
+      <p>A CARRIEL CONTA nasceu para oferecer atendimento prático e acessível, ajudando pessoas e negócios a resolverem demandas digitais com mais tranquilidade.</p>
+    </section>
+
+    <section id="contato">
+      <div class="contact">
+        <h2>Entre em contato</h2>
+        <p>Troque o número do botão pelo seu WhatsApp e comece a receber clientes pelo site.</p>
+        <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar agora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 CARRIEL CONTA. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
